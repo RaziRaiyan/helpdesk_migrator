@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developers.gorgias.com)",
+      "WebFetch(domain:developer.zendesk.com)",
+      "WebFetch(domain:api.gorgias.com)",
+      "Bash(pnpm install *)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(pnpm config *)",
+      "Bash(pnpm ls *)",
+      "Bash(pnpm --filter '@openmigrate/shared' typecheck)",
+      "Bash(pnpm --filter '@openmigrate/shared' build)",
+      "Bash(pnpm --filter '@openmigrate/connectors' typecheck)",
+      "Bash(pnpm --filter '@openmigrate/api' typecheck)",
+      "Bash(pnpm --filter '@openmigrate/web' typecheck)",
+      "Bash(pnpm --filter '@openmigrate/shared' test)",
+      "Bash(pnpm --filter '@openmigrate/connectors' test)",
+      "Bash(pnpm test *)"
+    ]
+  }
+}

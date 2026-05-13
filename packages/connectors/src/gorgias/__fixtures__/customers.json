@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "id": 5001,
+      "external_id": "shopify-891234",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "+14155550100",
+      "language": "en",
+      "timezone": "America/New_York",
+      "created_datetime": "2023-06-15T12:00:00.000Z",
+      "meta": { "shopify_customer_id": "891234" }
+    },
+    {
+      "id": 5002,
+      "external_id": null,
+      "name": "Bob Jones",
+      "email": "bob@example.com",
+      "phone": null,
+      "language": null,
+      "timezone": null,
+      "created_datetime": "2023-11-20T08:30:00.000Z",
+      "meta": {}
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "nb_objects": 2
+  }
+}

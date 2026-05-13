@@ -1,0 +1,8 @@
+{
+  "data": [
+    { "name": "order-issue", "color": "#FF5733", "description": "Related to order problems" },
+    { "name": "priority", "color": "#C70039", "description": "Needs immediate attention" },
+    { "name": "returns", "color": "#FFC300", "description": null },
+    { "name": "vip", "color": null, "description": "VIP customer" }
+  ]
+}

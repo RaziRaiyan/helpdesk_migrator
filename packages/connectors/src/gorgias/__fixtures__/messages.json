@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": 9001,
+      "ticket": { "id": 1001 },
+      "source": {
+        "type": "email",
+        "from": { "address": "jane@example.com", "type": "customer" }
+      },
+      "sender": null,
+      "channel": "email",
+      "via": "email",
+      "subject": "Where is my order #9821?",
+      "body_text": "Hi, I placed an order last week but haven't received it yet. Order #9821.",
+      "body_html": "<p>Hi, I placed an order last week but haven't received it yet. Order #9821.</p>",
+      "public": true,
+      "created_datetime": "2024-03-01T09:15:00.000Z",
+      "attachments": [],
+      "meta": {}
+    },
+    {
+      "id": 9002,
+      "ticket": { "id": 1001 },
+      "source": {
+        "type": "email",
+        "from": { "id": 2001, "type": "agent" }
+      },
+      "sender": { "id": 2001 },
+      "channel": "email",
+      "via": "email",
+      "subject": "Re: Where is my order #9821?",
+      "body_text": "Hi Jane, I'm looking into this right now. I'll update you shortly.",
+      "body_html": "<p>Hi Jane, I'm looking into this right now. I'll update you shortly.</p>",
+      "public": true,
+      "created_datetime": "2024-03-01T10:00:00.000Z",
+      "attachments": [],
+      "meta": {}
+    },
+    {
+      "id": 9003,
+      "ticket": { "id": 1001 },
+      "source": { "type": "internal-note" },
+      "sender": { "id": 2002 },
+      "channel": "email",
+      "via": "internal-note",
+      "subject": null,
+      "body_text": "Checked with the warehouse — order shipped yesterday, tracking will appear tomorrow.",
+      "body_html": null,
+      "public": false,
+      "created_datetime": "2024-03-01T10:05:00.000Z",
+      "attachments": [
+        {
+          "id": 7001,
+          "name": "shipping-proof.pdf",
+          "url": "https://storage.gorgias.com/attachments/shipping-proof.pdf",
+          "content_type": "application/pdf",
+          "size": 48210
+        }
+      ],
+      "meta": {}
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "nb_objects": 3
+  }
+}

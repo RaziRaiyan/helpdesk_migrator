@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "id": 5001,
+      "type": "Comment",
+      "author_id": 801,
+      "body": "Hi, I can't log in. It keeps saying my password is wrong.",
+      "html_body": "<p>Hi, I can't log in. It keeps saying my password is wrong.</p>",
+      "public": true,
+      "attachments": [],
+      "created_at": "2024-03-05T11:00:00Z",
+      "metadata": {}
+    },
+    {
+      "id": 5002,
+      "type": "Comment",
+      "author_id": 1101,
+      "body": "Hi! I can help reset your account. Could you confirm the email you used to sign up?",
+      "html_body": "<p>Hi! I can help reset your account. Could you confirm the email you used to sign up?</p>",
+      "public": true,
+      "attachments": [
+        {
+          "id": 6001,
+          "file_name": "reset-guide.pdf",
+          "content_url": "https://company.zendesk.com/attachments/reset-guide.pdf",
+          "content_type": "application/pdf",
+          "size": 32768,
+          "thumbnails": []
+        }
+      ],
+      "created_at": "2024-03-05T11:30:00Z",
+      "metadata": {}
+    },
+    {
+      "id": 5003,
+      "type": "Comment",
+      "author_id": 1101,
+      "body": "Checked the auth logs — account was temporarily locked after 5 failed attempts.",
+      "html_body": "<p>Checked the auth logs — account was temporarily locked after 5 failed attempts.</p>",
+      "public": false,
+      "attachments": [],
+      "created_at": "2024-03-05T11:35:00Z",
+      "metadata": {}
+    }
+  ],
+  "meta": {
+    "has_more": false,
+    "after_cursor": null
+  }
+}

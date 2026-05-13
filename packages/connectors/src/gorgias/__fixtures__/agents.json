@@ -1,0 +1,35 @@
+{
+  "data": [
+    {
+      "id": 2001,
+      "name": "Alice Support",
+      "email": "alice@company.com",
+      "role": "agent",
+      "active": true,
+      "created_datetime": "2022-01-10T09:00:00.000Z",
+      "meta": {}
+    },
+    {
+      "id": 2002,
+      "name": "Carlos Admin",
+      "email": "carlos@company.com",
+      "role": "admin",
+      "active": true,
+      "created_datetime": "2021-05-01T09:00:00.000Z",
+      "meta": {}
+    },
+    {
+      "id": 2003,
+      "name": "Dana Deactivated",
+      "email": "dana@company.com",
+      "role": "agent",
+      "active": false,
+      "created_datetime": "2020-03-15T09:00:00.000Z",
+      "meta": {}
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "nb_objects": 3
+  }
+}

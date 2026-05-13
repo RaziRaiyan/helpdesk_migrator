@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "id": 1001,
+      "external_id": null,
+      "status": "open",
+      "channel": "email",
+      "subject": "Where is my order #9821?",
+      "created_datetime": "2024-03-01T09:15:00.000Z",
+      "updated_datetime": "2024-03-01T14:30:00.000Z",
+      "closed_datetime": null,
+      "tags": [{ "name": "order-issue" }, { "name": "priority" }],
+      "customer": { "id": 5001 },
+      "assignee_user": { "id": 2001 },
+      "assignee_team": { "id": 3001 },
+      "meta": {}
+    },
+    {
+      "id": 1002,
+      "external_id": "ext-abc123",
+      "status": "closed",
+      "channel": "chat",
+      "subject": "Return request for damaged item",
+      "created_datetime": "2024-02-28T16:00:00.000Z",
+      "updated_datetime": "2024-02-28T17:45:00.000Z",
+      "closed_datetime": "2024-02-28T17:45:00.000Z",
+      "tags": [{ "name": "returns" }],
+      "customer": { "id": 5002 },
+      "assignee_user": null,
+      "assignee_team": { "id": 3001 },
+      "meta": {}
+    },
+    {
+      "id": 1003,
+      "external_id": null,
+      "status": "spam",
+      "channel": "email",
+      "subject": null,
+      "created_datetime": "2024-02-27T08:00:00.000Z",
+      "updated_datetime": "2024-02-27T08:01:00.000Z",
+      "closed_datetime": "2024-02-27T08:01:00.000Z",
+      "tags": [],
+      "customer": null,
+      "assignee_user": null,
+      "assignee_team": null,
+      "meta": {}
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "nb_objects": 3
+  }
+}
